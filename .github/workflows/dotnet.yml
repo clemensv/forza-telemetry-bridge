@@ -34,7 +34,7 @@ jobs:
           dotnet publish --configuration Release --output publish
 
       - name: Archive build output
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v6
         with:
           name: Vasters.ForzaBridge
           path: publish/
@@ -45,7 +45,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - name: Download build output
-        uses: actions/download-artifact@v3
+        uses: actions/download-artifact@v7
         with:
           name: Vasters.ForzaBridge
           path: forzabridge
